@@ -1,6 +1,6 @@
 # Proyecto Vermicompostaje - Documentación Técnica
 
-## 📋 Descripción del Proyecto
+## Descripción del Proyecto
 
 Sistema de monitoreo y análisis de datos de vermicompostaje que sincroniza información desde sensores en tiempo real hacia una base de datos en la nube (Railway), permitiendo trabajo colaborativo entre el equipo de desarrollo.
 
@@ -11,7 +11,7 @@ mysql://root:rrFOLBpYBSBLmcucYnMkuATYByrEspss@centerbeam.proxy.rlwy.net:34896/ra
 ```
 ---
 
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 proyecto_vermicompostaje/
@@ -28,7 +28,7 @@ proyecto_vermicompostaje/
 
 ---
 
-## 🗄️ Esquema de Base de Datos
+##  Esquema de Base de Datos
 
 ### Tablas Principales:
 
@@ -95,7 +95,7 @@ python crear_tablas.py
 
 ---
 
-## 💻 Scripts Disponibles
+## Scripts Disponibles
 
 ### 1. `crear_tablas.py`
 **Propósito:** Crea el esquema completo de la base de datos en Railway.
@@ -129,7 +129,7 @@ python cargar_datos.py
 ============================================================
 ```
 
-### 3. `sincronizar_bd.py` ⭐
+### 3. `sincronizar_bd.py` 
 **Propósito:** Sincroniza datos en tiempo real desde la BD del profesor hacia Railway.
 
 **Cuándo usar:** Para mantener los datos actualizados automáticamente cada 10 segundos.
@@ -139,10 +139,9 @@ python sincronizar_bd.py
 ```
 
 **Características:**
-- ✅ Sincronización automática cada 10 segundos
-- ✅ Evita duplicados automáticamente
-- ✅ Logging profesional con estadísticas
-- ✅ Ctrl+C para detener
+- Sincronización automática cada 10 segundos
+- Evita duplicados automáticamente
+- Logging profesional con estadísticas
 
 **Salida esperada:**
 ```
@@ -204,7 +203,7 @@ POST /api/lecturas              # Crear nueva lectura
 
 ---
 
-## 🛠️ Herramientas de Desarrollo
+## Herramientas de Desarrollo
 
 ### VS Code - Extensión MySQL
 Para visualizar la base de datos directamente en VS Code:
@@ -235,26 +234,5 @@ SELECT sensor_id, AVG(temperatura) as temp_promedio
 FROM lecturas
 GROUP BY sensor_id;
 ```
-
----
-
-## 📊 Estado Actual del Proyecto
-
-✅ Base de datos en Railway configurada y funcionando  
-✅ 5 tablas creadas (sensores, lecturas, usuarios, alertas, lecturas_agregadas)  
-✅ 7 sensores registrados (Experimentos 1-7)  
-✅ 791+ registros de datos históricos cargados  
-✅ Sistema de sincronización en tiempo real implementado  
-✅ Acceso compartido para todo el equipo  
-
-
-## 📝 Notas Adicionales
-
-- La base de datos en Railway tiene un plan gratuito con límites. Monitorear uso.
-- Los datos se sincronizan desde la BD del profesor (requiere autorización de IP).
-- Mantener backups periódicos de los datos importantes.
-- Documentar cualquier cambio en el esquema de la base de datos.
-
----
 
 **Última actualización:** 20 de enero de 2026
